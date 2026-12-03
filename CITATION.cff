@@ -1,23 +1,16 @@
 cff-version: 1.2.0
-message: "If you use materials from this repository in your work, please cite this repository and acknowledge its contributors where appropriate."
+message: "Please cite this repository when referencing its organizational documentation."
 type: generic
 title: "Cuito Cuanavale University GitHub Organization Documentation"
 repository-code: "https://github.com/Universidade-Cuito-Cuanavale/.github"
 url: "https://github.com/Universidade-Cuito-Cuanavale"
-license: MIT
-abstract: >
-  This repository contains organizational documentation, policies,
-  guidelines, and general information for the GitHub organization
-  of Cuito Cuanavale University (Universidade Cuíto Cuanavale).
-  Individual software projects, datasets, and research outputs
-  should provide their own citation metadata and applicable
-  licensing information.
+abstract: "This repository contains organizational documentation, policies, guidelines, and general information for the GitHub organization of Cuito Cuanavale University."
 keywords:
-  - Cuito Cuanavale University
-  - Universidade Cuíto Cuanavale
-  - GitHub Organization
-  - Open Source
-  - Higher Education
-  - Scientific Research
-  - Software Development
-  - Angola
+  - "Cuito Cuanavale University"
+  - "Universidade Cuito Cuanavale"
+  - "GitHub Organization"
+  - "Open Source"
+  - "Higher Education"
+  - "Scientific Research"
+  - "Software Development"
+  - "Angola"
