@@ -1,0 +1,42 @@
+# CODEOWNERS
+#
+# Cuito Cuanavale University (UCC)
+# Universidade Cuíto Cuanavale
+#
+# This file defines code ownership and review responsibilities
+# for this repository.
+#
+# Replace the placeholder GitHub usernames below with verified
+# and authorized UCC maintainers before enabling ownership rules.
+#
+# Documentation:
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default ownership for all files
+# * @YOUR-UCC-GITHUB-USERNAME
+
+# Organization documentation
+# *.md @YOUR-UCC-GITHUB-USERNAME
+
+# GitHub organization profile
+# /profile/ @YOUR-UCC-GITHUB-USERNAME
+
+# Security-related documentation
+# /SECURITY.md @YOUR-UCC-GITHUB-USERNAME
+
+# Privacy-related documentation
+# /PRIVACY.md @YOUR-UCC-GITHUB-USERNAME
+
+# Governance and institutional policies
+# /GOVERNANCE.md @YOUR-UCC-GITHUB-USERNAME
+# /CODE_OF_CONDUCT.md @YOUR-UCC-GITHUB-USERNAME
+
+# Contribution and support documentation
+# /CONTRIBUTING.md @YOUR-UCC-GITHUB-USERNAME
+# /SUPPORT.md @YOUR-UCC-GITHUB-USERNAME
+
+# Software source code (for future project repositories)
+# /src/ @YOUR-UCC-GITHUB-USERNAME
+# /tests/ @YOUR-UCC-GITHUB-USERNAME
+# /docs/ @YOUR-UCC-GITHUB-USERNAME
+
