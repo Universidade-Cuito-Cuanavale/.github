@@ -4,7 +4,7 @@ type: generic
 title: "Cuito Cuanavale University Open-Source and Research Projects"
 repository-code: "https://github.com/Universidade-Cuito-Cuanavale/.github"
 url: "https://github.com/Universidade-Cuito-Cuanavale"
-license: "CC0-1.0"
+license: MIT
 abstract: >
   This repository contains organizational documentation and general
   information for the GitHub organization of Cuito Cuanavale University
